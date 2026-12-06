@@ -1,5 +1,7 @@
 <?php
 include("config.php");
+session_start();
+if(!isset($_SESSION['usertype'])) { header("location:admin.php"); exit; }
 if(isset($_GET["id"]))
 {
 	$id=$_GET["id"];

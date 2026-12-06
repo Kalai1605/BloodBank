@@ -1,5 +1,7 @@
 <?php 
 include("config.php");
+session_start();
+if(!isset($_SESSION['usertype'])) { header("location:admin.php"); exit; }
 include("admin_function.php");
 
 if(isset($_POST["q"])&&$_POST["q"]!="")

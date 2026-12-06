@@ -4,7 +4,7 @@ include("config.php");
 include("admin_function.php");
  if(!isset($_SESSION['usertype']))
  {
-	 header("location:admin.php");
+	 header("location:admin.php"); exit;
  }
  
  $sql="SELECT * FROM state";
